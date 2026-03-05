@@ -6,7 +6,7 @@ const msgcontainer = document.querySelector(".msg-container")
 const reset = document.querySelector("#reset-btn")
 const newbtn = document.querySelector("#new-btn")
 
-let turno = true; // it is state halat
+let turno = true; 
 
 let winningpatterns = [
     [0,1,2],
@@ -20,8 +20,8 @@ let winningpatterns = [
 
 ];
 
-const resetgame = () => { // he function aye
-    turno = true;// he state matlab wari turn turno ji aye  
+const resetgame = () => {
+    turno = true;  
     enableboxes();
     msgcontainer.classList.add("hide")
 }
