@@ -3,63 +3,74 @@
     padding: 0;
 }
 body{
-    background-color: #4ea17a;
+    background-color: olive;
     text-align: center;
 }
+
 .container{
-    height: 70vh;
-    /* border: 2px solid; */
+    height: 85vh;
     display: flex;
     justify-content: center;
     align-items: center;
+    margin-top: 20px;
 }
 .game{
-    /* border: 2px solid; */
-  height: 60vmin;
-  width: 60vmin;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
-  gap: 5px;
-}
-.box{
-    /* border: 2px solid; */
-    height: 18vmin;
-    width: 18vmin;
+    height: 65vmin;
+    width: 65vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
     border-radius: 10px;
-    border: none;
-    box-shadow: 0,0,10px rgb(0,0,0,0.2);
-    font-size: 8vmin;
-    background-color: rgb(27, 9, 126);
-    color: white;
-}
-#reset-btn{
-    padding: 15px;
-    background-color: tomato;
-    border: none;
-    font-weight: 700;
-    font-size: 15px;
-    color: white;
-    border-radius: 10px;
-}
-#new-btn{
-    padding: 15px;
-    background-color: tomato;
-    border: none;
-    font-weight: 700;
-    font-size: 15px;
-    color: white;
-    border-radius: 10px;
-}
-p{
-    color: white;
-    font-size: 8vmin;
+    gap: 10px;
 }
 
-.msg-container{
-    height: 30vh;
+.box{
+    height: 120px;
+    width: 120px;
+    border: none;
+    background-color:rgb(1, 146, 47);
+    font-size: 3rem;
+    color: white;
+    border-radius: 10px;
+    box-shadow: 0px 0px 16px rgba(0,0,0,0.3);
+    cursor: pointer;
 }
+
+#reset-btn{
+    position: absolute;
+    top: 580px;
+    left: 623px;
+    padding: 15px 15px;
+    background-color: orangered;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#msg-container{
+    height: 10px;
+}
+
+#msg{
+    font-size: 33px;
+}
+
+#new-game{
+    padding: 15px 15px;
+    background-color: orangered;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
 .hide{
     display: none;
-} 
+}
+
+
+
